@@ -1,0 +1,89 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|c:\\users\\melys\\todoapi\\minimaltodoapi\\models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|solutionrelative:models\\todoitem.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|c:\\users\\melys\\todoapi\\minimaltodoapi\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|solutionrelative:program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|c:\\users\\melys\\todoapi\\minimaltodoapi\\minimaltodoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}",
+      "RelativeMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|solutionrelative:minimaltodoapi.http||{5703B403-55E7-4C63-8C88-A8F52C7A45C5}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|c:\\users\\melys\\todoapi\\minimaltodoapi\\data\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{466B41F9-617B-097A-8C28-8D57EAF22948}|MinimalToDoApi.csproj|solutionrelative:data\\tododbcontext.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 3,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{1c4feeaa-4718-4aa9-859d-94ce25d182ba}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ToDoDbContext.cs",
+              "DocumentMoniker": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Data\\ToDoDbContext.cs",
+              "RelativeDocumentMoniker": "Data\\ToDoDbContext.cs",
+              "ToolTip": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Data\\ToDoDbContext.cs",
+              "RelativeToolTip": "Data\\ToDoDbContext.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAA8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T15:31:18.585Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "MinimalToDoApi.http",
+              "DocumentMoniker": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\MinimalToDoApi.http",
+              "RelativeDocumentMoniker": "MinimalToDoApi.http",
+              "ToolTip": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\MinimalToDoApi.http",
+              "RelativeToolTip": "MinimalToDoApi.http",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAAAAAAeAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.003502|",
+              "WhenOpened": "2025-09-20T15:14:04.613Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "ToDoItem.cs",
+              "DocumentMoniker": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Models\\ToDoItem.cs",
+              "RelativeDocumentMoniker": "Models\\ToDoItem.cs",
+              "ToolTip": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Models\\ToDoItem.cs",
+              "RelativeToolTip": "Models\\ToDoItem.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAApAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:59:52.065Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Program.cs",
+              "RelativeDocumentMoniker": "Program.cs",
+              "ToolTip": "C:\\Users\\melys\\ToDoApi\\MinimalToDoApi\\Program.cs",
+              "RelativeToolTip": "Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-09-20T14:50:04.073Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
